@@ -15,6 +15,7 @@ from circuit_breaker import circuit_breaker, NotAliveError
         TimeoutError,
     ],
     sleep_time_sec=5,
+    recovery_time_sec=60,
 )
 def fetch_habr_article(article_id: int) -> str:
     """Загружает HTML-страницу статьи с Хабра."""
